@@ -47,6 +47,11 @@
 
   background-color: var(--gray-300);
   border-radius: 12px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.contact-links-card:hover {
+  box-shadow: 0 0 0 2px var(--blue);
 }
 
 .contact-links-card-logo {
