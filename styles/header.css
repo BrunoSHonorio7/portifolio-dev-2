@@ -4,16 +4,25 @@
   background-repeat: no-repeat;
   background-position: center;
 
-  height: 750px;
+  min-height: 110vh;
   width: 100%;
-  margin-top: 7.5rem;
   
   display: flex;
   justify-content: center;
-  align-self: center;
+  align-items: flex-start;
   position: relative;
+
+  padding-top: 7.5rem;
 }
 
+.intro-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1040px;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
 .avatar {
   position: relative;
   display: flex;
@@ -21,7 +30,7 @@
   align-items: center;
   width: 97px;
   height: 97px;
-  padding: 5rem 0 3.5rem 0;
+  margin-top: 1.5rem;
 }
 
 .avatar img:nth-child(1) {
@@ -54,28 +63,29 @@
   align-items: center;
   text-align: center;
   margin-top: 3.5rem;
-}
-span {
-  font: var(--subtitle);
-  color: var(--gray-500);
-}
 
-h1 {
-  font: var(--title-lg);
-  padding-top: .5rem;
-}
+  & > span {
+    font: var(--subtitle);
+    color: var(--gray-500);
+  }
 
-p {
-  font: var(--text-sm);
-  color: var(--gray-400);
-  padding-top: 1.25rem;
-}
+  & > h1{
+    font: var(--title-lg);
+    padding-top: .5rem;
+  }
 
+  & > p {
+    font: var(--text-sm);
+    color: var(--gray-400);
+    padding-top: 1.25rem;
+  }
+
+}
 
 .tags {
   display: flex;
   gap: 1rem;
-  padding: 5rem;
+  margin-top: 5rem;
 }
 
 .tags span {
@@ -98,8 +108,17 @@ p {
 }
 
 .caret {
-  position: absolute;
-  display: flex;
-  justify-content: center;
-  bottom: 1rem;
+
+  margin-top: 5rem;
+
+  & > img {
+    width: 32px;
+    aspect-ratio: 1/1;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+  }
+
+  & > img:hover {
+    opacity: 1;
+  }
 }
