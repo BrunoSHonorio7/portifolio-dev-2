@@ -1,0 +1,57 @@
+#services {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+
+  background-color: var(--gray-100);
+}
+
+.services-header {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5.5rem;
+  text-align: center;
+  gap: .5rem;
+
+  & > span {
+    font: var(--subtitle);
+    color: var(--red);
+  }
+}
+
+.services-cardTotal {
+  display: flex;
+  margin-top: 3.5rem;
+  margin-bottom: 7.5rem;
+  gap: 1.5rem;
+
+}
+
+.services-card {
+  border: 2px solid var(--gray-200);
+  border-radius: 12px;
+}
+
+.services-card-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  aspect-ratio: 1/1;
+  margin-top: 1.25rem;
+  margin-left: 1.25rem;
+}
+
+.services-card-text {
+  display: flex;
+  flex-direction: column;
+  margin: 1.25rem;
+  gap: .5rem;
+
+  & > span {
+    font: var(--text-sm);
+    color: var(--gray-500);
+  }
+}
