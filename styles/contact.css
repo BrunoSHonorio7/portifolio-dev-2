@@ -41,17 +41,30 @@
   margin-bottom: 12.5rem;
 }
 
+/* .contact-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  
+  color: inherit;
+} */
+
 .contact-links-card {
   display: flex;
   align-items: center;
-
   background-color: var(--gray-300);
   border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  height: 68px;
   transition: box-shadow 0.2s ease, transform 0.2s ease;
+  padding: 0;
 }
 
 .contact-links-card:hover {
   box-shadow: 0 0 0 2px var(--blue);
+  transform: scale(1.02);
+  cursor: pointer;
 }
 
 .contact-links-card-logo {
